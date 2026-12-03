@@ -41,6 +41,6 @@ JourneyMap (Fabric) 6.0.10 or newer for 26.1.2 or Xaero's Maps (Fabric) for 26.1
 
 
 
-Optional: Mod Menu (for the in-game settings screen)
+Optional: Mod Menu (for the in-game settings screen).
 
 
